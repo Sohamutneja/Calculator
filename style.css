@@ -1,0 +1,37 @@
+.calculator
+{
+    background-color: lightgoldenrodyellow;
+    width: 350px;
+    padding: 15px;
+    border-radius: 23px;
+}
+body
+{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+}
+#display
+{
+    text-align: right;
+    padding-right: 5px;
+    margin-bottom: 15px;
+    width: 300px;
+    height: 30px;
+}
+.buttons
+{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+
+button
+{
+    height: 38px;
+    font-size: 19px;
+    cursor: pointer;
+}
